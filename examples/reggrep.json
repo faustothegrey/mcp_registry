@@ -1,0 +1,20 @@
+{
+  "id": "reggrep",
+  "description": "School enrollment counts, nationality breakdowns, and lesson hours",
+  "transport": "streamable-http",
+  "url": "http://127.0.0.1:3334/mcp",
+  "launchAgent": "com.reggrep.mcp",
+  "auth": {
+    "type": "bearer",
+    "tokenFile": "~/Library/Application Support/RegGrep/mcp-token"
+  },
+  "proxy": {
+    "enabled": true,
+    "tools": [
+      "list_sites_and_courses",
+      "count_enrollment_requests",
+      "get_nationality_breakdown",
+      "get_lesson_hours"
+    ]
+  }
+}
